@@ -1,0 +1,5 @@
+cache/
+out/
+server/node_modules/
+server/cursor.json
+.env
